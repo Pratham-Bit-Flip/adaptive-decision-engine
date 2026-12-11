@@ -1,0 +1,5 @@
+read_verilog rtl/ade_top.v rtl/arbiter.v rtl/decision_engine.v rtl/monitor.v rtl/request_buffer.v
+synth_ice40 -top ade_top -json build/fpga.json
+check -assert
+stat
+write_verilog -noattr -noexpr build/mapped.v
