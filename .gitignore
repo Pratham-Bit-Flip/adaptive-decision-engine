@@ -1,0 +1,6 @@
+build/
+reports/
+*.vcd
+*.backup
+__pycache__/
+*.pyc
